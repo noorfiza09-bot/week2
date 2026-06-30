@@ -1,0 +1,10 @@
+{
+  "users": [],
+  "notes": [],
+  "refresh_tokens": [],
+  "_seq": {
+    "users": 0,
+    "notes": 0,
+    "refresh_tokens": 0
+  }
+}
